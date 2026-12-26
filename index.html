@@ -26,12 +26,12 @@
 {"@context":"https://schema.org","@graph":[
   {"@type":"WebSite","name":"BeviQui","alternateName":"BeviQui - App fontanelle acqua potabile","url":"https://beviqui.it/","inLanguage":"it-IT","description":"BeviQui mostra sulla mappa le fontanelle e le case dell'acqua potabile pubbliche più vicine a te. Gratis, senza registrazione."},
   {"@type":"Organization","name":"BeviQui","url":"https://beviqui.it/","logo":"https://beviqui.it/logo.png","founder":{"@type":"Person","name":"Francesco Guizzardi"}},
-  {"@type":"MobileApplication","name":"BeviQui","alternateName":"BeviQui - Fontanelle acqua potabile","operatingSystem":"iOS, Android","applicationCategory":"TravelApplication","applicationSubCategory":"Maps & Navigation","inLanguage":"it-IT","url":"https://beviqui.it/","downloadUrl":"https://beviqui.it/scarica","installUrl":"https://beviqui.it/scarica","screenshot":["https://beviqui.it/img/schermata-mappa.webp","https://beviqui.it/img/schermata-contribuisci.webp","https://beviqui.it/img/schermata-community.webp","https://beviqui.it/img/schermata-recensioni.webp"],"featureList":"Mappa delle fontanelle di acqua potabile, indicazioni, contributi della community con verifica AI, case dell'acqua","author":{"@type":"Person","name":"Francesco Guizzardi"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"App gratuita per trovare fontanelle e case dell'acqua potabile pubbliche vicino a te, su mappa, con indicazioni. Aggiungi quelle mancanti: community e AI le verificano. Mostra i punti d'acqua di tutta Italia (dati OpenStreetMap, dal vivo) e cresce con la community."},
+  {"@type":"MobileApplication","name":"BeviQui","alternateName":"BeviQui - Fontanelle acqua potabile","operatingSystem":"iOS, Android","applicationCategory":"TravelApplication","applicationSubCategory":"Maps & Navigation","inLanguage":"it-IT","url":"https://beviqui.it/","downloadUrl":"https://beviqui.it/scarica/","installUrl":"https://beviqui.it/scarica/","screenshot":["https://beviqui.it/img/schermata-mappa.webp","https://beviqui.it/img/schermata-contribuisci.webp","https://beviqui.it/img/schermata-community.webp","https://beviqui.it/img/schermata-recensioni.webp"],"featureList":"Mappa delle fontanelle di acqua potabile, indicazioni, contributi della community con verifica AI, case dell'acqua","author":{"@type":"Person","name":"Francesco Guizzardi"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"App gratuita per trovare fontanelle e case dell'acqua potabile pubbliche vicino a te, su mappa, con indicazioni. Aggiungi quelle mancanti: community e AI le verificano. Mostra i punti d'acqua di tutta Italia (dati OpenStreetMap, aggiornati ogni settimana) e cresce con la community."},
   {"@type":"FAQPage","mainEntity":[
     {"@type":"Question","name":"È davvero gratis?","acceptedAnswer":{"@type":"Answer","text":"Sì, al 100%. Nessun costo nascosto."}},
     {"@type":"Question","name":"Devo registrarmi?","acceptedAnswer":{"@type":"Answer","text":"No. Apri e usi tutto subito. Ti chiediamo il nome solo dopo il tuo primo contributo, per ringraziarti."}},
-    {"@type":"Question","name":"L'acqua delle fontanelle è sicura?","acceptedAnswer":{"@type":"Answer","text":"Sono punti di acqua potabile pubblica gestiti dagli enti locali. Dove serve, la community segnala lo stato."}},
-    {"@type":"Question","name":"Funziona nella mia città?","acceptedAnswer":{"@type":"Answer","text":"Sì: BeviQui mostra i punti di acqua potabile pubblica di tutta Italia, dal vivo — sono già oltre 68.000 sulla mappa e crescono con la community. A Brescia e provincia funziona anche offline."}},
+    {"@type":"Question","name":"L'acqua delle fontanelle è sicura?","acceptedAnswer":{"@type":"Answer","text":"Sono i punti segnati come acqua potabile nelle mappe pubbliche e dalla community. I dati possono non essere aggiornati: prima di bere guarda sempre i cartelli sul posto. Dove serve, la community segnala lo stato."}},
+    {"@type":"Question","name":"Funziona nella mia città?","acceptedAnswer":{"@type":"Answer","text":"Sì: BeviQui mostra i punti di acqua potabile pubblica di tutta Italia, con i dati OpenStreetMap aggiornati ogni settimana: sono già oltre 68.000 sulla mappa e crescono con la community. A Brescia e provincia funziona anche offline."}},
     {"@type":"Question","name":"Da dove arrivano i dati?","acceptedAnswer":{"@type":"Answer","text":"Dalle mappe pubbliche di OpenStreetMap e dai contributi della community."}},
     {"@type":"Question","name":"BeviQui è l'app o l'abbeveratoio per cani?","acceptedAnswer":{"@type":"Answer","text":"BeviQui è l'app gratuita che mostra sulla mappa le fontanelle di acqua potabile pubbliche in Italia. Non è il prodotto per animali dal nome simile: è un'applicazione per iPhone e Android."}}
   ]}
@@ -327,14 +327,6 @@
   .qr img{width:190px; height:190px; border-radius:12px}
   .qr span{display:block; margin-top:10px; color:var(--grigio); font-size:.88rem; font-weight:600}
 
-  /* ---------- lista attesa ---------- */
-  .iscrizione{display:flex; gap:11px; flex-wrap:wrap; justify-content:center; margin-top:24px}
-  .iscrizione input{
-    flex:1 1 260px; max-width:340px; padding:15px 20px; border-radius:999px; border:1.5px solid var(--bordo);
-    font:inherit; font-size:1rem; background:#fff; color:var(--inchiostro);
-  }
-  .iscrizione input:focus{outline:none; border-color:var(--acqua-chiara); box-shadow:0 0 0 4px rgba(63,169,194,.18)}
-
   /* ---------- domande ---------- */
   .domande{max-width:52rem; margin:0 auto}
   details{
@@ -491,7 +483,7 @@
       <div class="fiducia sale" style="--ritardo:320ms">
         <span><b class="spunta">✓</b> Senza registrazione</span>
         <span><b class="spunta">✓</b> Senza pubblicità</span>
-        <span><b class="spunta">✓</b> I tuoi dati restano tuoi</span>
+        <span><b class="spunta">✓</b> Nessun tracciamento</span>
       </div>
     </div>
 
@@ -576,7 +568,7 @@
         </div>
         <div class="testo">
           <h3>Aggiungi la tua scoperta</h3>
-          <p>Scatti la foto, dai un nome, tocchi Registra. La posizione la prende il GPS e la foto la verifichiamo in un lampo.</p>
+          <p>Scatti la foto, dai un nome, tocchi Registra. La posizione la prende il GPS; la foto la controlliamo prima di pubblicarla, di solito in pochi minuti.</p>
         </div>
       </article>
 
@@ -673,7 +665,7 @@
         <h2>Scaricala adesso. È gratis.</h2>
         <p>BeviQui è su iPhone e su Android: la scarichi gratis dall'App Store e da Google Play.<span class="solo-grande"> Inquadra il codice con la fotocamera e comincia subito a trovare l'acqua intorno a te.</span></p>
         <div class="azioni">
-          <a class="bottone bianco" href="/app/">Scarica per iPhone</a>
+          <a class="bottone bianco" href="https://apps.apple.com/it/app/id6775767613">Scarica per iPhone</a>
           <a class="bottone bianco" href="https://play.google.com/store/apps/details?id=com.beviqui.app">Scarica per Android</a>
         </div>
         <p class="sotto">Gratis, senza registrazione, senza pubblicità.</p>
@@ -715,34 +707,6 @@
   </div>
 </section>
 
-<!-- ============ LISTA ============ -->
-<svg class="onda" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 54V26c180-26 360-26 540 0s360 26 540 0 300-13 360-6v34z"/></svg>
-<section class="neve" id="lista">
-  <div class="contenitore">
-    <div class="intestazione appare" style="margin-bottom:0">
-      <h2>Vuoi essere tra i primi?</h2>
-      <p class="sottotitolo">Lasciaci la tua email: ti avvisiamo appena BeviQui arriva nella tua zona, con le nuove fontanelle vicino a te. Solo acqua buona.</p>
-      <!--
-        ⚠️ Questo modulo inviava a `https://formspree.io/f/XXXXXXXX` — il segnaposto della
-        documentazione di Formspree, mai sostituito. Alla prova d'invio rispondeva
-        {"error":"Form not found"}: ogni email lasciata qui era PERSA, e chi la lasciava
-        finiva su una pagina d'errore. Corretto il 18/09/2026.
-
-        Ora invia alla stessa funzione che usa /android/ e che funziona. La funzione accetta
-        un campo `fonte`: qui vale `sito/home`, così questa lista d'attesa resta distinta dai
-        tester Android e non sporca il conto che serve a Google Play.
-      -->
-      <form class="iscrizione" id="modulo-avviso" novalidate>
-        <input type="email" id="email-avviso" name="email" placeholder="La tua email" required aria-label="La tua email">
-        <button class="bottone" type="submit" id="invia-avviso">Avvisami</button>
-      </form>
-      <p class="fonte" id="esito-avviso" style="margin-top:16px">Rispettiamo la tua privacy. Ti scriviamo solo quando conta.</p>
-    </div>
-  </div>
-</section>
-<svg class="onda sotto" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0 54V26c180-26 360-26 540 0s360 26 540 0 300-13 360-6v34z"/></svg>
-
-
 <!-- ============ DOMANDE ============ -->
 <section id="domande">
   <div class="contenitore">
@@ -750,8 +714,8 @@
     <div class="domande appare">
       <details><summary>È davvero gratis?</summary><p>Sì, al 100%. Nessun costo nascosto.</p></details>
       <details><summary>Devo registrarmi?</summary><p>No. Apri e usi tutto subito. Ti chiediamo il nome solo dopo il tuo primo contributo, per ringraziarti.</p></details>
-      <details><summary>L'acqua delle fontanelle è sicura?</summary><p>Sono punti di acqua potabile pubblica gestiti dagli enti locali. Dove serve, la community segnala lo stato.</p></details>
-      <details><summary>Funziona nella mia città?</summary><p>Sì: BeviQui mostra i punti di acqua potabile pubblica di tutta Italia, dal vivo — sono già oltre 68.000 sulla mappa e crescono con la community. A Brescia e provincia funziona anche offline.</p></details>
+      <details><summary>L'acqua delle fontanelle è sicura?</summary><p>Sono i punti segnati come acqua potabile nelle mappe pubbliche e dalla community. I dati possono non essere aggiornati: prima di bere guarda sempre i cartelli sul posto. Dove serve, la community segnala lo stato.</p></details>
+      <details><summary>Funziona nella mia città?</summary><p>Sì: BeviQui mostra i punti di acqua potabile pubblica di tutta Italia, con i dati OpenStreetMap aggiornati ogni settimana: sono già oltre 68.000 sulla mappa e crescono con la community. A Brescia e provincia funziona anche offline.</p></details>
       <details><summary>Da dove arrivano i dati?</summary><p>Dalle mappe pubbliche di OpenStreetMap e dai contributi della community.</p></details>
       <details><summary>BeviQui è l'app o l'abbeveratoio per cani?</summary><p>BeviQui è l'app gratuita che mostra sulla mappa le fontanelle di acqua potabile pubbliche in Italia. Non è il prodotto per animali dal nome simile: è un'applicazione per iPhone e Android.</p></details>
     </div>
@@ -772,8 +736,8 @@
         <ul>
           <li><a href="/app/">Scarica l'app</a></li>
           <li><a href="https://play.google.com/store/apps/details?id=com.beviqui.app">Android su Google Play</a></li>
-          <li><a href="/fontanelle/brescia">Fontanelle a Brescia</a></li>
-          <li><a href="/fontanelle/lombardia">Fontanelle in Lombardia</a></li>
+          <li><a href="/fontanelle/brescia/">Fontanelle a Brescia</a></li>
+          <li><a href="/fontanelle/lombardia/">Fontanelle in Lombardia</a></li>
         </ul>
       </div>
       <div>
@@ -787,7 +751,7 @@
       </div>
     </div>
     <div class="coda">
-      <span>© <span id="anno">2026</span> BeviQui · Astra Gardens di Guizzardi Francesco · Via Passere 2, 25020 Flero (BS) · P.IVA 04489190985</span>
+      <span>© <span id="anno">2026</span> BeviQui · Astra Gardens di Guizzardi Francesco · Via Passere 2, 25020 Flero (BS) · P.IVA 04489190985 · REA BS-618970</span>
       <span>Dati fontanelle © OpenStreetMap contributors · Meteo da Open-Meteo</span>
     </div>
   </div>
@@ -897,57 +861,5 @@
 })();
 </script>
 
-<script>
-/* Iscrizione alla lista d'attesa della home.
-   Il modulo di prima inviava a un segnaposto di Formspree e le email si perdevano (vedi il
-   commento nella sezione «Vuoi essere tra i primi?»). Qui si usa la funzione che già regge
-   /android/. La chiave è la `anon` di Supabase: è pubblica per definizione, sta anche in
-   /android/, e da sola non apre nulla — l'archivio degli indirizzi è privato e ci scrive
-   solo la funzione, col suo ruolo di servizio. */
-(function () {
-  var URL_FN = 'https://waxzrmlspgpuxvftzkvd.supabase.co/functions/v1/tester-signup';
-  var CHIAVE = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndheHpybWxzcGdwdXh2ZnR6a3ZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA5Mjc5MjksImV4cCI6MjA5NjUwMzkyOX0.J4vSIKgqDTjAQpSJb81kGD1Yhdrp0eyo_4y3yNcgiX0';
-
-  var modulo = document.getElementById('modulo-avviso');
-  if (!modulo) return;
-  var campo = document.getElementById('email-avviso');
-  var bottone = document.getElementById('invia-avviso');
-  var esito = document.getElementById('esito-avviso');
-
-  function dì(testo, colore) {
-    esito.textContent = testo;
-    esito.style.color = colore || '';
-  }
-
-  modulo.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var mail = (campo.value || '').trim();
-    if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)) {
-      dì('Controlla l’email: sembra incompleta.', '#b3261e');
-      campo.focus();
-      return;
-    }
-    bottone.disabled = true;
-    var etichetta = bottone.textContent;
-    bottone.textContent = 'Un attimo…';
-    fetch(URL_FN, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', apikey: CHIAVE, Authorization: 'Bearer ' + CHIAVE },
-      body: JSON.stringify({ email: mail, fonte: 'sito/home' }),
-    })
-      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
-      .then(function (res) {
-        if (!res.ok) throw new Error((res.d && res.d.error) || 'Riprova tra poco.');
-        modulo.style.display = 'none';
-        dì('Fatto! Ti avvisiamo appena BeviQui arriva nella tua zona. 💧', '');
-      })
-      .catch(function (er) {
-        bottone.disabled = false;
-        bottone.textContent = etichetta;
-        dì(er.message || 'Riprova tra poco.', '#b3261e');
-      });
-  });
-})();
-</script>
 </body>
 </html>

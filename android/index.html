@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Installa BeviQui su Android</title>
     <meta name="description" content="Installa BeviQui su Android da Google Play: gratis, in un tocco, e si aggiorna da sola. Trova le fontanelle d'acqua pubbliche vicino a te." />
+    <link rel="canonical" href="https://beviqui.it/android/" />
     <link rel="icon" href="/favicon.png" />
     <style>
       * { box-sizing: border-box; margin: 0; }
@@ -19,14 +20,6 @@
               border-radius: 20px; box-shadow: 0 10px 28px rgba(0,0,0,.28); }
       h1 { font-size: 26px; line-height: 1.18; margin-bottom: 10px; letter-spacing: -.3px; font-weight: 800; }
       .sub { font-size: 16px; opacity: .92; line-height: 1.5; margin-bottom: 24px; }
-      label { display: block; text-align: left; font-size: 14px; font-weight: 700; margin: 0 2px 6px; opacity: .96; }
-      label span { opacity: .7; font-weight: 500; }
-      .campo {
-        width: 100%; font-size: 17px; padding: 15px 16px; border: 0; border-radius: 13px;
-        color: #12303A; background: #fff;
-      }
-      .campo::placeholder { color: #90a7af; }
-      .facolt { font-size: 12.5px; opacity: .82; text-align: left; margin: 6px 2px 18px; }
       .btn {
         display: flex; align-items: center; justify-content: center; gap: 9px;
         width: 100%; padding: 17px 18px; border: 0; border-radius: 14px; text-decoration: none;
@@ -36,22 +29,11 @@
       }
       .btn svg { flex: none; }
       .btn:active { transform: scale(.98); }
-      .btn[disabled] { opacity: .6; }
-      .btn.secondario { background: rgba(255,255,255,.14); color: #fff; box-shadow: none; font-weight: 700; }
-      #err { display: none; color: #FFE0D8; font-weight: 700; font-size: 14px; margin-top: 14px; }
-      #ok { display: none; }
       .passi { text-align: left; background: rgba(255,255,255,.13); border-radius: 14px;
                padding: 15px 18px; margin: 18px 0 6px; font-size: 14.5px; line-height: 1.65; }
       .hint { font-size: 12.5px; opacity: .8; margin-top: 12px; line-height: 1.5; }
-      .oppure { display: flex; align-items: center; gap: 12px; margin: 26px 0 16px; font-size: 13px; opacity: .8; }
-      .oppure::before, .oppure::after { content: ""; flex: 1; height: 1px; background: rgba(255,255,255,.35); }
-      details { text-align: left; }
-      details summary { list-style: none; cursor: pointer; }
-      details summary::-webkit-details-marker { display: none; }
-      details[open] summary .btn { margin-bottom: 16px; }
-      .canali { font-size: 14px; opacity: .92; line-height: 1.5; margin-top: 14px; }
       .nota { font-size: 12.5px; opacity: .76; margin-top: 22px; line-height: 1.5; }
-      .nota a, .canali a { color: #fff; }
+      .nota a { color: #fff; }
       .back { display: inline-block; margin-top: 20px; color: #fff; opacity: .85; font-size: 14px; }
     </style>
   </head>
@@ -59,116 +41,34 @@
     <div class="wrap">
       <img class="logo" src="/logo-mark.png" alt="BeviQui" />
 
-      <!-- STATO 1: Google Play per primo, il modulo email/WhatsApp come via in più -->
-      <div id="form-stato">
-        <h1>Installa BeviQui su Android</h1>
-        <p class="sub">BeviQui è su Google Play: la installi gratis in un tocco e si aggiorna da sola.</p>
-        <!--
-          Dal 21/10/2026 BeviQui è PUBBLICA su Google Play (produzione, tutti i Paesi). Il link
-          allo store sostituisce l'APK di agosto (1.1.8) e il link di adesione al test chiuso,
-          che qui stavano prima: l'APK restava fermo alla versione scaricata (runtimeVersion a
-          policy fingerprint, gli aggiornamenti non lo raggiungevano) e il test chiuso non esiste
-          più. Aggiornato il 09/11/2026.
-        -->
-        <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.beviqui.app">
-          <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1z"/><path d="M16.2 15.5L13 12.3 3.6 21.7c.3.4.9.4 1.6 0l11-6.2"/><path d="M16.2 9.1l-11-6.2c-.6-.4-1.2-.3-1.6 0L13 12.3l3.2-3.2z"/></svg>
-          Apri Google Play
-        </a>
-        <div class="passi">
-          <strong>Come si installa (30 secondi):</strong><br />
-          1. Tocca <strong>Apri Google Play</strong>.<br />
-          2. Tocca <strong>Installa</strong>.<br />
-          3. Apri BeviQui: la fontanella più vicina è già sulla mappa.
-        </div>
-        <p class="hint" id="hint-social" style="display:none">
-          Google Play resta fermo? Tocca <strong>&#8942;</strong> in alto a destra → <strong>«Apri in Chrome»</strong>.
-        </p>
-
-        <div class="oppure">oppure</div>
-        <details>
-          <summary><span class="btn secondario">Mandami il link sul telefono</span></summary>
-          <form id="modulo" novalidate>
-            <label for="email">La tua email</label>
-            <input id="email" class="campo" type="email" inputmode="email" autocomplete="email"
-                   autocapitalize="off" spellcheck="false" placeholder="nome@email.com" required />
-            <div style="height:14px"></div>
-            <label for="wa">Il tuo WhatsApp <span>(facoltativo)</span></label>
-            <input id="wa" class="campo" type="tel" inputmode="tel" autocomplete="tel"
-                   placeholder="+39 333 123 4567" />
-            <p class="facolt">Se lo lasci, ti mandiamo il link anche su WhatsApp, in orario di lavoro.</p>
-            <button type="submit" class="btn" id="invia">Ricevi il link</button>
-          </form>
-          <p id="err"></p>
-        </details>
+      <h1>Installa BeviQui su Android</h1>
+      <p class="sub">BeviQui è su Google Play: la installi gratis in un tocco e si aggiorna da sola.</p>
+      <!-- BeviQui è pubblica su Google Play dal 21/10/2026: questa pagina porta solo allo store.
+           Il modulo che mandava il link per email è stato tolto il 26/12/2026: la pagina non raccoglie dati. -->
+      <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.beviqui.app">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1z"/><path d="M16.2 15.5L13 12.3 3.6 21.7c.3.4.9.4 1.6 0l11-6.2"/><path d="M16.2 9.1l-11-6.2c-.6-.4-1.2-.3-1.6 0L13 12.3l3.2-3.2z"/></svg>
+        Apri Google Play
+      </a>
+      <div class="passi">
+        <strong>Come si installa (30 secondi):</strong><br />
+        1. Tocca <strong>Apri Google Play</strong>.<br />
+        2. Tocca <strong>Installa</strong>.<br />
+        3. Apri BeviQui: la fontanella più vicina è già sulla mappa.
       </div>
+      <p class="hint" id="hint-social" style="display:none">
+        Google Play resta fermo? Tocca <strong>&#8942;</strong> in alto a destra → <strong>«Apri in Chrome»</strong>.
+      </p>
+      <a class="back" href="/">← Torna a beviqui.it</a>
 
-      <!-- STATO 2: link in arrivo -->
-      <div id="ok">
-        <h1>Fatto, il link è in arrivo</h1>
-        <p class="sub" id="canali">Te lo mandiamo via email.</p>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.beviqui.app">
-          <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1z"/><path d="M16.2 15.5L13 12.3 3.6 21.7c.3.4.9.4 1.6 0l11-6.2"/><path d="M16.2 9.1l-11-6.2c-.6-.4-1.2-.3-1.6 0L13 12.3l3.2-3.2z"/></svg>
-          Apri Google Play adesso
-        </a>
-        <p class="hint">Intanto puoi installarla da qui: è lo stesso link che ti arriva.</p>
-        <a class="back" href="/">← Torna a beviqui.it</a>
-      </div>
-
-      <p class="nota">Usiamo l'email solo per mandarti il link; il numero, se lo lasci, solo per il messaggio
-        su WhatsApp. Niente pubblicità, non li cediamo a nessuno.
-        <a href="/privacy.html">Privacy</a>.</p>
-      <p class="nota" style="margin-top:10px">BeviQui · Astra Gardens di Guizzardi Francesco · Via Passere 2, 25020 Flero (BS) · P.IVA 04489190985</p>
+      <p class="nota">Questa pagina non raccoglie dati: porta a Google Play.
+        <a href="/privacy.html">Privacy</a> · <a href="/termini.html">Termini</a></p>
+      <p class="nota" style="margin-top:10px">BeviQui · Astra Gardens di Guizzardi Francesco · Via Passere 2, 25020 Flero (BS) · P.IVA 04489190985 · REA BS-618970 · beviqui.app@gmail.com</p>
     </div>
     <script>
       (function () {
-        var URL_FN = 'https://waxzrmlspgpuxvftzkvd.supabase.co/functions/v1/tester-signup';
-        // Chiave `anon` di Supabase: pubblica per definizione, da sola non apre nulla (l'archivio
-        // degli indirizzi è privato e ci scrive solo la funzione lato server).
-        var CHIAVE = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndheHpybWxzcGdwdXh2ZnR6a3ZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA5Mjc5MjksImV4cCI6MjA5NjUwMzkyOX0.J4vSIKgqDTjAQpSJb81kGD1Yhdrp0eyo_4y3yNcgiX0';
-        var modulo = document.getElementById('modulo');
-        var email = document.getElementById('email');
-        var wa = document.getElementById('wa');
-        var invia = document.getElementById('invia');
-        var err = document.getElementById('err');
-        var formStato = document.getElementById('form-stato');
-        var ok = document.getElementById('ok');
-        var canali = document.getElementById('canali');
         // Dentro Instagram/Facebook il passaggio a Google Play a volte resta fermo: mostro il trucco "apri in Chrome".
         var dentroSocial = /Instagram|FBAN|FBAV|FB_IAB|TikTok|Snapchat|Line\//i.test(navigator.userAgent || '');
         if (dentroSocial) document.getElementById('hint-social').style.display = 'block';
-        function mostraErr(t) { err.textContent = t; err.style.display = 'block'; }
-        modulo.addEventListener('submit', function (e) {
-          e.preventDefault();
-          err.style.display = 'none';
-          var mail = (email.value || '').trim();
-          if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)) {
-            mostraErr('Controlla l’email: sembra incompleta.');
-            return;
-          }
-          var tel = (wa.value || '').replace(/[^\d+]/g, '');
-          invia.disabled = true;
-          invia.textContent = 'Un attimo…';
-          fetch(URL_FN, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', apikey: CHIAVE, Authorization: 'Bearer ' + CHIAVE },
-            body: JSON.stringify({ email: mail, telefono: tel, fonte: 'sito/android' }),
-          })
-            .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
-            .then(function (res) {
-              if (!res.ok) throw new Error((res.d && res.d.error) || 'Riprova tra poco.');
-              formStato.style.display = 'none';
-              ok.style.display = 'block';
-              canali.textContent = tel
-                ? 'Te lo mandiamo via email e su WhatsApp, in orario di lavoro.'
-                : 'Te lo mandiamo via email.';
-              window.scrollTo(0, 0);
-            })
-            .catch(function (er) {
-              invia.disabled = false;
-              invia.textContent = 'Ricevi il link';
-              mostraErr(String((er && er.message) || 'Riprova tra poco.'));
-            });
-        });
       })();
     </script>
   </body>
